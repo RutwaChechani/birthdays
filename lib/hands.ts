@@ -9,7 +9,8 @@ export async function createHandLandmarker(): Promise<HandLandmarker> {
   return HandLandmarker.createFromOptions(fileset, {
     baseOptions: {
       // Self-hosted so Vercel serves it — CDN model fetches are unreliable.
-      modelAssetPath: "/models/hand_landmarker.task",
+      modelAssetPath:
+        "https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/1/hand_landmarker.task",
       delegate: "GPU",
     },
     runningMode: "VIDEO",
